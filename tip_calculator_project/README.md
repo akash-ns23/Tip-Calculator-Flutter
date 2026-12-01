@@ -128,19 +128,6 @@ flutter doctor
    build/app/outputs/flutter-apk/app-release.apk
    ```
 
-## Repository structure
-
-```text
-tip_calculator_project/
-├── lib/
-│   └── main.dart             # Application UI and calculation state
-├── test/
-│   └── widget_test.dart      # Widget-level calculation and safety tests
-├── pubspec.yaml              # Flutter project configuration
-├── analysis_options.yaml      # Dart lint configuration
-└── README.md                 # Project overview and setup guide
-```
-
 ## Validation checklist
 
 - [x] Bill amount is entered through a `TextField`
@@ -166,26 +153,6 @@ For static analysis:
 ```bash
 flutter analyze
 ```
-
-## GitHub publication
-
-1. Create a new GitHub repository named `tip-calculator-flutter`.
-2. Extract the ZIP and open a terminal inside the project directory.
-3. Initialize and push the project:
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Build polished Flutter tip calculator"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/tip-calculator-flutter.git
-   git push -u origin main
-   ```
-
-4. Replace `YOUR-USERNAME` with your GitHub username.
-5. Add a screenshot of the running app to the repository (for example, `screenshots/tip-calculator.png`) and embed it in this README if desired.
-6. Set repository visibility to **Public** if you need to share it openly, or configure access according to your internship submission requirements.
-7. Submit the repository URL and, as requested by the learner guide, include a sample-calculation screenshot and checked test results in your InternCircle task submission.
 
 ## Learning outcomes
 
